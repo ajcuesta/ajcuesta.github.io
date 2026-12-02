@@ -7,7 +7,7 @@ author: "Antonio J. Cuesta"
 tags:
   - conferencia
   - divulgación
-image: "https://i.ytimg.com/vi/7egJIXqxHBw/hqdefault.jpg"
+image: "https://i.ytimg.com/vi/7egJIXqxHBw/maxresdefault.jpg"
 description: "Conferencia de divulgación"
 toc: 
 weight: 1
