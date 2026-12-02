@@ -18,4 +18,4 @@ weight: 1
 Delivered at the Palacete Modernista in Fuente Obejuna (Córdoba) as part of the Scientific Lecture Series "Looking at the sky".
 
 Organized by the University of Córdoba’s Scientific Culture and Innovation Unit, the Astronomical Association of Córdoba, and the Fuente Obejuna Town Council.
-{{ youtube 7egJIXqxHBw }}
+{{< youtube 7egJIXqxHBw >}}

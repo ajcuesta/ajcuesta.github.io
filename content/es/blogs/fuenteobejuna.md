@@ -18,4 +18,4 @@ weight: 1
 Impartida en el Palacete Modernista de Fuente Obejuna (Córdoba), dentro del Ciclo de Conferencias "Mirando al Cielo".
 
 Organizado por la Unidad de Cultura Científica y la Innovación de la Universidad de Córdoba, la Agrupación Astronómica de Córdoba, y el Excelentísimo Ayuntamiento de Fuente Obejuna.
-{{ youtube 7egJIXqxHBw }}
+{{< youtube 7egJIXqxHBw >}}
